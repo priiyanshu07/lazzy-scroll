@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a bug or device compatibility issue in Lazzy Scroll
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Phone Model & Android Version
+      placeholder: "e.g., Pixel 8 / Tecno Camon 30, Android 14"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lazzy Scroll Version
+      placeholder: "e.g., v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce it.
+    validations:
+      required: true
