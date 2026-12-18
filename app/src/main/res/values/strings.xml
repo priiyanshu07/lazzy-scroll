@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lazzy Scroll</string>
+    <string name="accessibility_service_label">Lazzy Scroll Hand Scroller</string>
+    <string name="accessibility_service_description">Performs touchless swipe-up, swipe-down, double-tap, and custom hand-gesture actions over Instagram Reels and short-video apps. No screen content is collected or sent off-device.</string>
+</resources>
